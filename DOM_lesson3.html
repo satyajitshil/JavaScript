@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>Tutorial</title>
+    </head>
+    <body>
+        <h1 id="heading">Welcome</h1>
+        <p class="intro">Hello</p>
+        <p>How are you?</p>
+        <script>
+            let div = document.createElement('div');
+            div.className = 'alert';
+            div.innerHTML = "<p> You made a div </p>";
+            document.body.append(div);
+
+            let heading = document.getElementById("heading");
+            heading.innerHTML= '🤗';
+
+            document.querySelector('.intro').innerHTML = "<strong> Good Job </strong>";
+
+            let tip = document.createElement('h2')
+            tip.className = "tip"
+            tip.innerHTML = "Tip of the day!"
+            document.body.prepend(tip)
+            
+        </script>
+    </body>
+</html>
