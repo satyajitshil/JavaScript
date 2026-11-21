@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>Spooky Story</title>
+       
+        <style>
+            body.dark {
+                color: white;
+                background: black;
+            }
+            button {
+                display: block;
+                margin: 5px;
+             }
+            .textEntry {
+                margin-top: 12px;
+                margin-bottom: 15px;
+            }
+        </style>
+
+    </head>
+    <body>
+        <h1>💀 THE BASEMENT 💀</h1>
+        <strong><p id="story">I went looking for my friend, who was hiding in the BASEMENT...</p></strong>
+        <button onclick="goDark()"><strong>Get Into the MOOD 😱<strong></button>
+        <div class="textEntry"> ⚠️Type you name here⚠️... if you dare...<input type="text" id="name"></div>
+        <button onclick="Scream()"><strong>PLEASE, PLEASE DON'T CLICK ME!!!😰</strong></button>
+        <button onclick="finish()"><strong>TELL ME WHAT HAPPENED NEXT!!!</strong></button>
+        
+        <script>
+            function goDark(){
+                document.body.className =  "dark";
+            }
+            function Scream(){
+                var personname = document.getElementById("name").value;
+                alert("💀I told you not to do that " + personname);
+            }
+            function finish(){
+                document.getElementById("story").innerHTML="So I carefully checked the damp dungeon... There YOU ARE!!! 😁"
+            }
+
+        </script>
+    </body>
+</html>
