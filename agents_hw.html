@@ -1,0 +1,45 @@
+<html>
+    <head>
+        <title>Spooky Story</title>
+       
+        <style>
+            body.dark {
+                color: white;
+                background: black;
+            }
+            button {
+                display: block;
+                margin: 5px;
+             }
+            .textEntry {
+                margin-top: 12px;
+                margin-bottom: 15px;
+            }
+        </style>
+
+    </head>
+    <body>
+        <h1>Agency
+            
+        </h1>
+        <strong><p id="story">Agent Res</p></strong>
+        <button onclick="goDark()"><strong>Prepare 😱<strong></button>
+        <div class="textEntry"> ⚠️Type you name here⚠️<input type="text" id="name"></div>
+        <button onclick="warn()"><strong>DON'T CLICK</strong></button>
+        <button onclick="finish()"><strong>Next Mission</strong></button>
+        
+        <script>
+            function goDark(){
+                document.body.className =  "dark";
+            }
+            function warn(){
+                var personname = document.getElementById("name").value;
+                alert("💀I told you not to do that. You will be brainwashed... " + personname);
+            }
+            function finish(){
+                document.getElementById("story").innerHTML="Infiltrate Bark Ogama's house for any leads!!! 😁"
+            }
+
+        </script>
+    </body>
+</html>
